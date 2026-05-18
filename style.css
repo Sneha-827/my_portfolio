@@ -1,0 +1,105 @@
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background-color: #222831;
+    padding: 15px 40px;
+
+    position: sticky;
+    top: 0;
+    z-index:1000;
+    transition: 0.3s ease;
+}
+
+.navbar .scrolled{
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.navlinks {
+    display: flex;
+    gap: 30px;
+}
+
+
+a {
+    text-decoration: none;
+    color: white;
+    font-size: 15px;
+    position: relative;
+
+}
+
+a:hover {
+
+    color: rgb(129, 210, 210);
+    margin: 0px;
+    padding: 21px 0px;
+
+
+
+}
+
+body {
+    margin: 0;
+    background-color: #eeeeee;
+}
+
+.icon {
+    color: white;
+    font-size: 25px;
+    font-weight: 600;
+}
+
+.hero span {
+    display: inline-block;
+    color: #00ADB5;
+    animation: slideIn 1s ease forwards;
+}
+
+@keyframes slideIn {
+    from {
+        transform: translateY(20px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.hero {
+    padding: 100px 20px;
+    text-align: center;
+}
+
+h2 {
+    font-size: 30px;
+}
+
+p {
+    font-size: 25px;
+}
+
+.projects {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.project-container {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: #eeeeee;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    border: 1px solid #ddd;
+    border-radius: 20px;
+}
+html{
+    scroll-behavior: smooth;
+}
