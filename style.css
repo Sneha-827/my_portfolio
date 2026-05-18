@@ -8,13 +8,11 @@
 
     position: sticky;
     top: 0;
-    z-index:1000;
+    z-index: 1000;
     transition: 0.3s ease;
+
 }
 
-.navbar .scrolled{
-    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
-}
 
 .navlinks {
     display: flex;
@@ -43,6 +41,7 @@ a:hover {
 body {
     margin: 0;
     background-color: #eeeeee;
+    padding: 0;
 }
 
 .icon {
@@ -70,8 +69,10 @@ body {
 }
 
 .hero {
-    padding: 100px 20px;
+    display: flex;
     text-align: center;
+    flex-direction: column;
+    justify-content: center;
 }
 
 h2 {
@@ -87,6 +88,7 @@ p {
     text-align: center;
 }
 
+
 .project-container {
     display: flex;
     justify-content: center;
@@ -96,10 +98,85 @@ p {
 
 .card {
     background-color: #eeeeee;
-    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
     border: 1px solid #ddd;
     border-radius: 20px;
 }
-html{
+
+.card img {
+    margin-top: 10px;
+}
+
+.card h3 {
+    font-size: 25px;
+}
+
+.card p {
+    margin: 10px;
+    text-align: center;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+html {
     scroll-behavior: smooth;
+    scroll-snap-type: y mandatory;
+
+}
+
+.btn {
+    display: inline-block;
+    background-color: #00ADB5;
+    color: white;
+    border-radius: 20px;
+    margin-bottom: 15px;
+    padding: 10px 20px;
+
+}
+
+.btn:hover {
+    color: white;
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    margin-bottom: 15px;
+    padding: 10px 20px;
+
+
+}
+
+section:not(.contact) {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    box-sizing: border-box;
+    text-align: center;
+    justify-content: center;
+   
+}
+
+section {
+    scroll-snap-align: start;
+}
+
+.contact {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    padding: 80px 20px;
+}
+
+footer {
+    scroll-snap-align: start;
+    padding: 5px 20px;
+    background-color: #222831;
+    color: #eeeeee;
+    text-align: center;
+}
+
+.social-icons img {
+    width: 24px;
+    height: 24px;
 }
